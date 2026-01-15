@@ -1,0 +1,4 @@
+/mnt/data/market_feed_handler_cpp/build/CMakeFiles/exchange_simulator.dir
+/mnt/data/market_feed_handler_cpp/build/CMakeFiles/feed_handler.dir
+/mnt/data/market_feed_handler_cpp/build/CMakeFiles/edit_cache.dir
+/mnt/data/market_feed_handler_cpp/build/CMakeFiles/rebuild_cache.dir

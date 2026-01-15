@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/feed_handler.dir/src/client/feed_handler.cpp.o CMakeFiles/feed_handler.dir/src/common/parser.cpp.o -o feed_handler  -lpthread 
